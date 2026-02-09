@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine?</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Will You Be My Valentine Please?</h1>
+    <img src="assets/dog.jpg" class="jpg" >
+    <div class="buttons">
+      <button id="yes-button">yes of course!!</button>
+      <button id="no-button">no i no wanna</button>
+    </div>
+  </div>
+  <audio controls autoplay loop>
+    <source src="assets/its-just-us.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+  <script>
+    document.getElementById("no-button").addEventListener("click", function () {
+      var yesButton = document.getElementById("yes-button");
+      var currentFontSize = parseInt(
+        window.getComputedStyle(yesButton).fontSize
+      );
+      yesButton.style.fontSize = currentFontSize + 10 + "px"; // Increase font size by 10px
+    });
+
+    document.getElementById("yes-button").addEventListener("click", function(){
+        window.location.href ="yes.html"
+    });
+  </script>
+
+</body>
+</html>
